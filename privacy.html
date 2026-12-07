@@ -18,13 +18,14 @@
 
   <main class="wrap doc">
     <h1>Privacy policy</h1>
-    <p>Last updated: December 7, 2026</p>
+    <p>Last updated: December 7, 2026 (multiple accounts, mod browsing)</p>
 
     <p>Atlas Launcher ("the launcher") is a desktop app that installs and starts Minecraft: Java Edition with the Atlas mod. This page explains what it does with your data. In short: <b>we don't run any servers that receive your account or play data.</b> Everything stays on your computer, apart from the requests below that the launcher makes directly to the services that provide the game.</p>
 
     <h2>Microsoft account sign-in</h2>
     <p>Sign-in happens on Microsoft's own website, using the OAuth 2.0 authorization-code flow with PKCE, or Microsoft's device-code flow. <b>You never type your password into the launcher</b>, and it never sees your password.</p>
     <p>After you sign in, the launcher receives tokens from Microsoft. It exchanges them with Xbox Live and Minecraft services to get a Minecraft session, check that you own Java Edition, and read your Minecraft profile (username, UUID and skin). The permissions it asks Microsoft for are <code>XboxLive.signin</code> and <code>offline_access</code>.</p>
+    <p>You can sign in more than one Microsoft account. Each account's tokens are handled the same way, and you can remove any account on its own.</p>
     <p>These tokens are:</p>
     <ul>
       <li>encrypted with Windows Data Protection (DPAPI) and stored only on your computer, in <code>%APPDATA%\Atlas Launcher\account.bin</code>;</li>
@@ -39,7 +40,7 @@
       <tr><td>Microsoft / Xbox Live / Minecraft services</td><td>Sign-in, ownership check, profile, game session</td></tr>
       <tr><td>Mojang (piston-meta / piston-data / resources.download.minecraft.net)</td><td>Minecraft game files, assets and the Java runtime</td></tr>
       <tr><td>FabricMC (meta.fabricmc.net, maven.fabricmc.net)</td><td>Fabric mod loader</td></tr>
-      <tr><td>Modrinth CDN</td><td>Fabric API</td></tr>
+      <tr><td>Modrinth (api.modrinth.com, cdn.modrinth.com)</td><td>Fabric API; and, when you use the Mods screen, mod search, mod icons and the mods you choose to install</td></tr>
       <tr><td>GitHub (our releases)</td><td>The Atlas release manifest and Atlas mod file</td></tr>
     </table>
     <p>These services receive the normal information any download request carries, such as your IP address. Each has its own privacy policy. The launcher sends no analytics or telemetry and has no tracking.</p>

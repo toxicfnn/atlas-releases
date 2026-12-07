@@ -1,6 +1,6 @@
 // ---- Edit these two lines after you create the GitHub repo -------------------------------------
 // The GitHub repo that holds your releases ("owner/name"). The download button reads its latest release.
-const RELEASES_REPO = 'YOUR-GITHUB-NAME/atlas-releases'
+const RELEASES_REPO = 'toxicfnn/atlas-releases'
 // Where people can reach you. Defaults to the repo's Issues page.
 const CONTACT_URL = `https://github.com/${RELEASES_REPO}/issues`
 // -------------------------------------------------------------------------------------------------

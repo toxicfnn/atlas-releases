@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Atlas Launcher</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt=""><span>Atlas<small>LAUNCHER</small></span></a>
+      <nav class="links"><a href="index.html#features">Features</a><a href="index.html#security">Sign-in &amp; security</a><a href="index.html#faq">FAQ</a></nav>
+      <a class="btn sm primary" data-download href="index.html#download">Download</a>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <h1>Privacy policy</h1>
+    <p>Last updated: December 7, 2026</p>
+
+    <p>Atlas Launcher ("the launcher") is a desktop app that installs and starts Minecraft: Java Edition with the Atlas mod. This page explains what it does with your data. In short: <b>we don't run any servers that receive your account or play data.</b> Everything stays on your computer, apart from the requests below that the launcher makes directly to the services that provide the game.</p>
+
+    <h2>Microsoft account sign-in</h2>
+    <p>Sign-in happens on Microsoft's own website, using the OAuth 2.0 authorization-code flow with PKCE, or Microsoft's device-code flow. <b>You never type your password into the launcher</b>, and it never sees your password.</p>
+    <p>After you sign in, the launcher receives tokens from Microsoft. It exchanges them with Xbox Live and Minecraft services to get a Minecraft session, check that you own Java Edition, and read your Minecraft profile (username, UUID and skin). The permissions it asks Microsoft for are <code>XboxLive.signin</code> and <code>offline_access</code>.</p>
+    <p>These tokens are:</p>
+    <ul>
+      <li>encrypted with Windows Data Protection (DPAPI) and stored only on your computer, in <code>%APPDATA%\Atlas Launcher\account.bin</code>;</li>
+      <li>sent only to Microsoft, Xbox Live and Minecraft services, the same services the official launcher uses;</li>
+      <li>never sent to us or anyone else, never written to logs, and left out of exported profiles and copied error reports.</li>
+    </ul>
+    <p>Sign out in the launcher to delete the stored tokens. You can also remove the launcher's access at any time in your Microsoft account's privacy settings (account.microsoft.com → Privacy → Apps and services).</p>
+
+    <h2>Network requests the launcher makes</h2>
+    <table>
+      <tr><th>Service</th><th>Why</th></tr>
+      <tr><td>Microsoft / Xbox Live / Minecraft services</td><td>Sign-in, ownership check, profile, game session</td></tr>
+      <tr><td>Mojang (piston-meta / piston-data / resources.download.minecraft.net)</td><td>Minecraft game files, assets and the Java runtime</td></tr>
+      <tr><td>FabricMC (meta.fabricmc.net, maven.fabricmc.net)</td><td>Fabric mod loader</td></tr>
+      <tr><td>Modrinth CDN</td><td>Fabric API</td></tr>
+      <tr><td>GitHub (our releases)</td><td>The Atlas release manifest and Atlas mod file</td></tr>
+    </table>
+    <p>These services receive the normal information any download request carries, such as your IP address. Each has its own privacy policy. The launcher sends no analytics or telemetry and has no tracking.</p>
+
+    <h2>Data stored on your computer</h2>
+    <p>Settings, saved servers, instance info and launcher logs are stored in <code>%APPDATA%\Atlas Launcher\</code>. Game files are stored in the game data folder you choose. Logs automatically remove access tokens and your Windows username before they're written. Uninstalling the launcher leaves this folder in place so your worlds aren't lost; delete it yourself to remove everything.</p>
+
+    <h2>Supporter purchases</h2>
+    <p>The optional Supporter upgrade isn't available yet. If it's added, payment will be handled entirely by a third-party payment provider, and this policy will be updated first to say what's shared with them.</p>
+
+    <h2>Children</h2>
+    <p>The launcher has no accounts of its own and collects no personal information. Microsoft account rules, including child account settings, apply to sign-in.</p>
+
+    <h2>Changes and contact</h2>
+    <p>Changes to this policy will be posted on this page with a new date. Questions: <a data-contact href="#">contact us on GitHub</a>.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="row"><span>© <span id="year">2026</span> Atlas</span><span><a href="index.html">Home</a> · <a data-releases href="#">Releases</a> · <a data-contact href="#">Contact</a></span></div>
+      <p class="disclaimer">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+    </div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>

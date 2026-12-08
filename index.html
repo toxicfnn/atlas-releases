@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas Launcher</title>
+  <meta name="description" content="Windows launcher for the Atlas client. Installs Minecraft 26.3, Fabric and Atlas in one click and keeps them updated.">
+  <meta property="og:title" content="Atlas Launcher">
+  <meta property="og:description" content="Installs Minecraft, Fabric and the Atlas client in one click.">
+  <meta property="og:image" content="assets/home.png">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#"><img src="assets/logo.png" alt="">Atlas</a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#screens">Screens</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn" data-download href="#install">Download</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1>The launcher for Atlas.</h1>
+      <p>Installs Minecraft 26.3, Fabric and the Atlas client in one click, then keeps them updated. Maps your base hunts. Tells you why you got kicked.</p>
+      <div class="actions">
+        <a class="btn big" data-download href="#install">Download for Windows</a>
+        <span class="mono dim" data-release>Windows 10 / 11, 64-bit</span>
+      </div>
+      <img class="shot" src="assets/home.png" alt="Atlas Launcher home screen">
+    </section>
+
+    <section id="features" class="wrap">
+      <h2>What's in it</h2>
+      <div class="cols">
+        <div>
+          <h3>Setup</h3>
+          <ul>
+            <li>One click: Minecraft, Fabric, Fabric API, Java and Atlas</li>
+            <li>Every download checked against a SHA-256 hash</li>
+            <li>Updates in the background, and the old version still plays if one fails</li>
+            <li>Repair button for broken installs</li>
+            <li>Own folder, so your <code>.minecraft</code> is left alone</li>
+            <li>Or play through the official Minecraft Launcher</li>
+          </ul>
+        </div>
+        <div>
+          <h3>For Atlas</h3>
+          <ul>
+            <li>Map of everything Atlas found: terrain, hits, stashes, trails, portals, signs</li>
+            <li>Turn modules on and off, rebind keys and change settings outside the game</li>
+            <li>Presets for travel, base hunting and PvP, plus share codes</li>
+            <li>Every session: time, chunks, new chunks, bases, kills, deaths</li>
+            <li>Kicked? It names the module that likely did it</li>
+            <li>Queue place in the tray, with alerts on Windows or Discord</li>
+            <li>See when friends are online</li>
+            <li>Worlds and configs backed up before every update</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Everything else</h3>
+          <ul>
+            <li>Mods, resource packs and shaders from Modrinth</li>
+            <li><code>.mrpack</code> import and export</li>
+            <li>Several accounts, one per instance, run side by side</li>
+            <li>Server list with live players and ping</li>
+            <li>Crash helper that names the broken mod</li>
+            <li>Sodium, Lithium and friends in one click</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="wrap">
+      <h2>Screens</h2>
+      <div class="screens" data-screens>
+        <div class="tabs" role="tablist">
+          <button role="tab" aria-selected="true" data-src="assets/home.png">Home</button>
+          <button role="tab" aria-selected="false" data-src="assets/map.png">Map</button>
+          <button role="tab" aria-selected="false" data-src="assets/modules.png">Modules</button>
+          <button role="tab" aria-selected="false" data-src="assets/mods.png">Mods</button>
+          <button role="tab" aria-selected="false" data-src="assets/servers.png">Servers</button>
+          <button role="tab" aria-selected="false" data-src="assets/crash.png">Crash helper</button>
+        </div>
+        <img class="shot" src="assets/home.png" alt="Screenshot">
+      </div>
+    </section>
+
+    <section id="install" class="wrap install">
+      <div>
+        <h2>Install</h2>
+        <ol>
+          <li>Run the installer.</li>
+          <li>Click <b>Install Atlas</b>.</li>
+          <li>Click <b>Play</b>.</li>
+        </ol>
+        <p class="dim">Windows will say “Windows protected your PC” because the installer isn't code-signed yet. Click <b>More info</b>, then <b>Run anyway</b>. Releases and hashes are on <a data-releases href="#">GitHub</a>.</p>
+      </div>
+      <div class="get">
+        <a class="btn big" data-download href="#">Download</a>
+        <span class="mono dim" data-release>Windows 10 / 11, 64-bit</span>
+      </div>
+    </section>
+
+    <section id="atlas" class="wrap">
+      <h2>About Atlas</h2>
+      <p>Atlas is a Fabric client for anarchy servers. It has 130+ modules for PvP, elytra travel, base hunting, render and automation. It's free, with no key needed.</p>
+      <p class="dim">Only use it on servers that allow client mods. Most others ban them.</p>
+    </section>
+
+    <section id="signin" class="wrap">
+      <h2>Sign-in</h2>
+      <p>You sign in on Microsoft's own page in your browser. Your password never goes through the launcher. Tokens are encrypted with Windows DPAPI, stay on your PC and only go to Microsoft, Xbox and Mojang. <a href="privacy.html">Privacy policy</a>.</p>
+    </section>
+
+    <section id="faq" class="wrap">
+      <h2>FAQ</h2>
+      <dl>
+        <dt>Do I need to own Minecraft?</dt>
+        <dd>Yes, Java Edition.</dd>
+        <dt>Does it touch my normal Minecraft?</dt>
+        <dd>No. Everything goes in <code>%APPDATA%\Atlas Launcher</code> or a folder you pick.</dd>
+        <dt>Where do the files come from?</dt>
+        <dd>Mojang, FabricMC and Modrinth. Only the Atlas jar comes from our GitHub. All of it is hash-checked.</dd>
+        <dt>Is it free?</dt>
+        <dd>Yes. A paid Atlas edition may come later. The free one stays free.</dd>
+        <dt>Mac or Linux?</dt>
+        <dd>Windows only for now.</dd>
+        <dt>Found a bug?</dt>
+        <dd><a data-contact href="#">Open an issue</a> and paste the error. The launcher's copy button strips your tokens and username.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span data-year>2026</span> Atlas · <a href="privacy.html">Privacy</a> · <a data-releases href="#">Releases</a> · <a data-contact href="#">Contact</a></span>
+    <span class="dim">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>

@@ -18,9 +18,9 @@
 
   <main class="wrap doc">
     <h1>Privacy policy</h1>
-    <p>Last updated: December 7, 2026 (multiple accounts, mod browsing)</p>
+    <p>Last updated: December 8, 2026 (anonymous usage stats)</p>
 
-    <p>Atlas Launcher ("the launcher") is a desktop app that installs and starts Minecraft: Java Edition with the Atlas mod. This page explains what it does with your data. In short: <b>we don't run any servers that receive your account or play data.</b> Everything stays on your computer, apart from the requests below that the launcher makes directly to the services that provide the game.</p>
+    <p>Atlas Launcher ("the launcher") is a desktop app that installs and starts Minecraft: Java Edition with the Atlas mod. This page explains what it does with your data. In short: <b>your account, sign-in and game data never reach us.</b> The only thing the launcher sends us is an anonymous usage count, described below. Everything else stays on your computer, apart from the requests below that the launcher makes directly to the services that provide the game.</p>
 
     <h2>Microsoft account sign-in</h2>
     <p>Sign-in happens on Microsoft's own website, using the OAuth 2.0 authorization-code flow with PKCE, or Microsoft's device-code flow. <b>You never type your password into the launcher</b>, and it never sees your password.</p>
@@ -42,8 +42,19 @@
       <tr><td>FabricMC (meta.fabricmc.net, maven.fabricmc.net)</td><td>Fabric mod loader</td></tr>
       <tr><td>Modrinth (api.modrinth.com, cdn.modrinth.com)</td><td>Fabric API; and, when you use the Mods screen, mod search, mod icons and the mods you choose to install</td></tr>
       <tr><td>GitHub (our releases)</td><td>The Atlas release manifest and Atlas mod file</td></tr>
+      <tr><td>Our stats server</td><td>Anonymous usage counts (see below)</td></tr>
     </table>
-    <p>These services receive the normal information any download request carries, such as your IP address. Each has its own privacy policy. The launcher sends no analytics or telemetry and has no tracking.</p>
+    <p>These services receive the normal information any download request carries, such as your IP address. Each has its own privacy policy.</p>
+
+    <h2>Anonymous usage stats</h2>
+    <p>To see how many people use the launcher and which versions are in use, the launcher sends us a small anonymous report when it starts and about once an hour while it's open. It contains:</p>
+    <ul>
+      <li>a random install ID created by the launcher. It's not linked to your PC's hardware, your Microsoft account or your Minecraft account, and reinstalling with a fresh data folder makes a new one;</li>
+      <li>the launcher and Atlas versions, your Windows version (10 or 11 and build number) and the launcher's display language;</li>
+      <li>whether you play through Atlas Launcher or the Minecraft Launcher, and how many instances you have;</li>
+      <li>for each day: how many times the launcher was opened, how many games were played, minutes played, and how many games crashed.</li>
+    </ul>
+    <p>It <b>never</b> includes your name, email, Microsoft or Minecraft username, UUID, tokens, server addresses, files, worlds or chat. Our server doesn't store IP addresses; they're only held in memory for a few minutes to block abuse. Reports are kept for up to two years as daily totals. If the stats server can't be reached, counts wait on your computer (<code>usage-stats.json</code>) and are sent later.</p>
 
     <h2>Data stored on your computer</h2>
     <p>Settings, saved servers, instance info and launcher logs are stored in <code>%APPDATA%\Atlas Launcher\</code>. Game files are stored in the game data folder you choose. Logs automatically remove access tokens and your Windows username before they're written. Uninstalling the launcher leaves this folder in place so your worlds aren't lost; delete it yourself to remove everything.</p>
@@ -52,7 +63,7 @@
     <p>The optional Supporter upgrade isn't available yet. If it's added, payment will be handled entirely by a third-party payment provider, and this policy will be updated first to say what's shared with them.</p>
 
     <h2>Children</h2>
-    <p>The launcher has no accounts of its own and collects no personal information. Microsoft account rules, including child account settings, apply to sign-in.</p>
+    <p>The launcher has no accounts of its own and collects no personal information; usage stats are anonymous. Microsoft account rules, including child account settings, apply to sign-in.</p>
 
     <h2>Changes and contact</h2>
     <p>Changes to this policy will be posted on this page with a new date. Questions: <a data-contact href="#">contact us on GitHub</a>.</p>
